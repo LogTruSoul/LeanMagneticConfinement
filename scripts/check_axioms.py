@@ -1,6 +1,7 @@
 """Read Lean's transitive axiom reports and require exact declaration coverage."""
 
 import argparse
+from collections import Counter
 from pathlib import Path
 import re
 
@@ -14,22 +15,22 @@ ENTRY = re.compile(
 
 def check(report, audit):
     requested = re.findall(r"^#print axioms ([^\s]+)", audit.read_text(encoding="utf-8-sig"), re.M)
-    if not requested or len(requested) != len(set(requested)):
-        raise ValueError(f"{audit.name}: empty or duplicate requests")
+    if not requested:
+        raise ValueError(f"{audit.name}: no requests")
     text = report.read_text(encoding="utf-8-sig")
     if re.search(r"\berror:|\bsorryAx\b|\bdeclaration uses .sorry.", text):
         raise ValueError(f"Lean diagnostic in {report.name}")
     observed = {}
-    for name, axioms in ENTRY.findall(text):
-        if name in observed:
-            raise ValueError(f"Duplicate axiom report for {name}")
+    results = ENTRY.findall(text)
+    if Counter(requested) != Counter(name for name, _ in results):
+        raise ValueError("Axiom report names or multiplicities differ from the audit input")
+    for name, axioms in results:
         used = {a.strip() for a in axioms.split(",") if a.strip()}
+        if name in observed and observed[name] != used:
+            raise ValueError(f"Conflicting axiom reports for {name}")
         if used - STANDARD:
             raise ValueError(f"Unapproved axioms for {name}: {sorted(used - STANDARD)}")
         observed[name] = used
-    diff = set(requested) ^ set(observed)
-    if diff:
-        raise ValueError(f"Unexpected or missing declarations: {sorted(diff)[:8]}")
     return observed
 
 
