@@ -1,0 +1,44 @@
+'GarrenBoozer.Geometry.forceBalance_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.rawResiduals_of_mhd_offAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.BoozerEquilibriumAt.residuals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.curveAxis_curvatureTorsion_mode_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.curveAxis_displacement_rigid_decomposition_of_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.parameterVariation_of_compactSpatialDerivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.diskPeano_diskTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.DiskPeano.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.inverseAmplitudeTwo_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.compactFamily_weakPressureRay_parameterVariations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.physicalCompatibility_of_boozer_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.physicalCompatibility_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.betaTrace_toroidally_constant_of_selected_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.support_finite_of_polynomial_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.reconstruct_of_fourier_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.fourierCoeff_mul_of_finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.fourierCoeff_weakToroidalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.single_constraint_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polynomial.discr_of_natDegree_eq_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.GoodReductionRing.exactValue_ne_zero_of_residue_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.quotientCoordinateProduct_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_excludes_common_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.CurrentFreeBoozerDiskAt.direction_of_punctured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.exists_modal_harmonicPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.realCylindricalPotential_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.exactCircularReference_gradShafranov_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

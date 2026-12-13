@@ -1,0 +1,28 @@
+import MagneticConfinement
+
+#print axioms GarrenBoozer.Geometry.forceBalance_exterior
+#print axioms GarrenBoozer.Geometry.rawResiduals_of_mhd_offAxis
+#print axioms GarrenBoozer.Geometry.BoozerEquilibriumAt.residuals
+#print axioms GarrenBoozer.Geometry.curveAxis_curvatureTorsion_mode_of_compactFamily
+#print axioms GarrenBoozer.Geometry.curveAxis_displacement_rigid_decomposition_of_modes
+#print axioms GarrenBoozer.parameterVariation_of_compactSpatialDerivatives
+#print axioms GarrenBoozer.NearAxis.diskPeano_diskTaylor
+#print axioms GarrenBoozer.NearAxis.DiskPeano.mul
+#print axioms GarrenBoozer.NearAxis.inverseAmplitudeTwo_correct
+#print axioms GarrenBoozer.NearAxis.compactFamily_weakPressureRay_parameterVariations
+#print axioms GarrenBoozer.NearAxis.physicalCompatibility_of_boozer_equilibrium
+#print axioms GarrenBoozer.NearAxis.physicalCompatibility_of_compactFamily
+#print axioms GarrenBoozer.NearAxis.betaTrace_toroidally_constant_of_selected_modes
+#print axioms GarrenBoozer.NearAxis.support_finite_of_polynomial_symbol
+#print axioms GarrenBoozer.NearAxis.reconstruct_of_fourier_support
+#print axioms GarrenBoozer.NearAxis.fourierCoeff_mul_of_finite_support
+#print axioms GarrenBoozer.NearAxis.fourierCoeff_weakToroidalDerivative
+#print axioms GarrenBoozer.single_constraint_minimum
+#print axioms Polynomial.discr_of_natDegree_eq_four
+#print axioms GarrenBoozer.GoodReductionRing.exactValue_ne_zero_of_residue_ne_zero
+#print axioms GarrenBoozer.Generic.quotientCoordinateProduct_represents
+#print axioms GarrenBoozer.Generic.quotient_norm_excludes_common_zero
+#print axioms GarrenBoozer.Vacuum.CurrentFreeBoozerDiskAt.direction_of_punctured
+#print axioms GarrenBoozer.Vacuum.exists_modal_harmonicPolynomial
+#print axioms GarrenBoozer.Vacuum.realCylindricalPotential_harmonic
+#print axioms GarrenBoozer.exactCircularReference_gradShafranov_exists

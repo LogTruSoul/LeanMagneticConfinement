@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Preserve the exact archived bytes, including mixed LF and CRLF sources.
+*.lean -text
+*.sha256 -text
+*.csv -text
+*.npz binary
+*.pdf binary
