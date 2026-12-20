@@ -6,9 +6,11 @@ Lean 4 tools for working with magnetohydrostatic equilibria near a magnetic axis
 
 ## Use the library
 
-Install Git, Elan and Python 3.10 or later. From a fresh checkout of `v0.1.0+apache.1` run
+Install Git, Elan and Python 3.10 or later. Clone and verify the release with the following commands.
 
 ```sh
+git clone --branch v0.1.0+arxiv.2 --single-branch https://github.com/LogTruSoul/LeanMagneticConfinement.git
+cd LeanMagneticConfinement
 python3 -B scripts/verify.py --fetch-cache
 ```
 
@@ -44,12 +46,18 @@ import MagneticConfinement.Magnetohydrostatics
 | [ExactAlgebra](MagneticConfinement/ExactAlgebra.lean) | Polynomial quotients, good reduction and constrained minima |
 | [Vacuum](MagneticConfinement/Vacuum.lean) | Cylindrical harmonic potentials and local analytic constructions |
 
-Existing declarations retain the `GarrenBoozer` namespace. Mathlib is the only direct external Lake dependency. The specialized pressure polynomials, finite-field witness data and final paper proofs live in GarrenBoozerRigidity. The paper repository includes the matching library revision for independent reproduction.
+Existing declarations retain the `GarrenBoozer` namespace. Mathlib is the only direct external Lake dependency. The specialized pressure polynomials, finite-field witness data and final paper proofs live in [GarrenBoozerRigidity](https://github.com/LogTruSoul/GarrenBoozerRigidity). The paper repository includes the matching library revision for independent reproduction.
 
 ## Credit
 
-The library accompanies [arXiv:2612.03976](https://arxiv.org/abs/2612.03976) by Xinan Dai, Hanxiao Zhang and Tailin Wu. Hanxiao Zhang independently verified the results, revised the manuscript and completed the Lean 4 formalization. Hanxiao Zhang and Tailin Wu are the corresponding authors. See [citation metadata](CITATION.cff) and [contribution guidance](CONTRIBUTING.md).
+Hanxiao Zhang independently verified the results, revised the manuscript and completed the Lean 4 formalization. Hanxiao Zhang and Tailin Wu are the corresponding authors. See [citation metadata](CITATION.cff) and [contribution guidance](CONTRIBUTING.md).
+
+## Citation
+
+Xinan Dai, Hanxiao Zhang and Tailin Wu (2026). [*Local Nonlinear Rigidity of Quasi-Axisymmetric Magnetohydrostatic Equilibria Near a Circular Axis*](https://arxiv.org/abs/2612.03976), arXiv:2612.03976. The proofs correspond to the revision submitted as v2.
+
+For a reproduction, also cite Hanxiao Zhang, [*LeanMagneticConfinement*](https://github.com/LogTruSoul/LeanMagneticConfinement), `v0.1.0+arxiv.2`, and the Git commit used. The tag identifies this distribution. The Lake package version remains `0.1.0`.
 
 ## License
 
-The original Lean sources and software are available under [Apache-2.0](LICENSE). See [attribution and scope](AUTHORS.md) for third-party material. The tag `v0.1.0+apache.1` records a licensing update to `v0.1.0`. Both tags use the same Lean proofs and Lake package versions.
+The original Lean sources and software are available under [Apache-2.0](LICENSE). See [attribution and scope](AUTHORS.md) for third-party material.

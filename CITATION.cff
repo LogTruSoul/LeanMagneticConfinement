@@ -2,8 +2,9 @@ cff-version: 1.2.0
 message: "Cite this software version and the accompanying paper. Include the Git commit when reporting a reproduction."
 type: software
 title: "LeanMagneticConfinement: Formal tools for magnetic confinement"
-version: "0.1.0+apache.1"
+version: "0.1.0+arxiv.2"
 license: Apache-2.0
+repository-code: "https://github.com/LogTruSoul/LeanMagneticConfinement"
 authors:
   - family-names: Zhang
     given-names: Hanxiao
@@ -26,4 +27,4 @@ preferred-citation:
       given-names: Tailin
   year: 2026
   url: "https://arxiv.org/abs/2612.03976"
-  notes: "arXiv:2612.03976. Identify the revision by its TeX digest when referring to the formalized statements."
+  notes: "arXiv:2612.03976. The formalization corresponds to the revision submitted as v2."
