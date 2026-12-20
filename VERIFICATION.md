@@ -1,6 +1,6 @@
 # Checking the library
 
-Release `v0.1.0` contains 214 Lean source files. They comprise 204 canonical modules, seven thematic entry points, the umbrella import, one example file and the audit. [The input manifest](verification/source.sha256) also fixes three build files. They match the files in `anc/lean/03_Lean_Infrastructure` of the companion manuscript. The code retains the original byte sequences, including the line endings used for the source hashes.
+Release `v0.1.0+apache.1` contains 214 Lean source files. They comprise 204 canonical modules, seven thematic entry points, the umbrella import, one example file and the audit. [The input manifest](verification/source.sha256) also fixes three build files. They match the files in `anc/lean/03_Lean_Infrastructure` of the companion manuscript. The code retains the original byte sequences, including the line endings used for the source hashes.
 
 ## Independent run
 

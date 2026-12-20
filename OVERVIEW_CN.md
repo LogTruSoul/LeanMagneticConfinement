@@ -9,3 +9,5 @@
 本库只直接依赖 Mathlib。论文特定的共振多项式、见证数据和最终刚性结论在 GarrenBoozerRigidity 仓库中。导入入口统一使用 `MagneticConfinement`，正式声明沿用 `GarrenBoozer` 命名空间。
 
 Hanxiao Zhang 完成了独立核验、修订稿和 Lean 4 形式化证明，并在修订中明确了指定倍频下界的附加假设，补充了总均方根估计。Hanxiao Zhang 与 Tailin Wu 为共同通讯作者。详见[贡献和授权说明](AUTHORS.md)。
+
+本仓库的原创 Lean 证明与软件采用 [Apache-2.0](LICENSE)。论文和第三方材料沿用各自的授权条款。

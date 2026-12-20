@@ -6,7 +6,7 @@ Lean 4 tools for working with magnetohydrostatic equilibria near a magnetic axis
 
 ## Use the library
 
-Install Git, Elan and Python 3.10 or later. From a fresh checkout of `v0.1.0` run
+Install Git, Elan and Python 3.10 or later. From a fresh checkout of `v0.1.0+apache.1` run
 
 ```sh
 python3 -B scripts/verify.py --fetch-cache
@@ -49,3 +49,7 @@ Existing declarations retain the `GarrenBoozer` namespace. Mathlib is the only d
 ## Credit
 
 The library accompanies [arXiv:2612.03976](https://arxiv.org/abs/2612.03976) by Xinan Dai, Hanxiao Zhang and Tailin Wu. Hanxiao Zhang independently verified the results, revised the manuscript and completed the Lean 4 formalization. Hanxiao Zhang and Tailin Wu are the corresponding authors. See [citation metadata](CITATION.cff) and [contribution guidance](CONTRIBUTING.md).
+
+## License
+
+The original Lean sources and software are available under [Apache-2.0](LICENSE). See [attribution and scope](AUTHORS.md) for third-party material. The tag `v0.1.0+apache.1` records a licensing update to `v0.1.0`. Both tags use the same Lean proofs and Lake package versions.

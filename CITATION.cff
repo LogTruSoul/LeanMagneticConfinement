@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "Cite this software version and the accompanying paper. Include the Git commit when reporting a reproduction."
 type: software
 title: "LeanMagneticConfinement: Formal tools for magnetic confinement"
-version: "0.1.0"
+version: "0.1.0+apache.1"
+license: Apache-2.0
 authors:
   - family-names: Zhang
     given-names: Hanxiao

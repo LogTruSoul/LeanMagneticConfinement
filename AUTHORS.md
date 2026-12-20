@@ -13,4 +13,4 @@ The manuscript records the use of GPT-6.2 Astra in developing some results and t
 
 ## Source and terms
 
-This is a source distribution for verification. No project-wide open-source license has been granted here. Reuse and redistribution of original code require the applicable rights or permission. The article, the software and third-party materials have distinct terms. Retain all upstream notices. [Mathlib](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842) and the Lean toolchain are separate dependencies and are not redistributed.
+Original software and Lean proof sources in this repository are licensed under the [Apache License, Version 2.0](LICENSE). The article and third-party material, including separately sourced data, retain their respective terms. Preserve upstream notices. [Mathlib](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842) and the Lean toolchain are separate dependencies and are not redistributed.
